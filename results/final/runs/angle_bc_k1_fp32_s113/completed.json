@@ -1,0 +1,9 @@
+{
+  "mean_return": -1153.4179173760215,
+  "sha256": {
+    "training.json": "77b10c9871e8cef6f7e87b3bccb2fdf9160fecaf44d7427fcefe347cf1d5eea5",
+    "validation.json": "20cc281f98d64f59c0a82b000ddaa94bf2fce8c9ffece0fef3c84955d6f7834e",
+    "evaluation.json": "a2d05cec2cfa806b62946d585421875a2bd82c3c735159569026971a09524ed8",
+    "model.pt": "1327093e7c5906c69fd92f0f7f6ede5632fd413bafef840620f790f35a1c20b3"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "environments": ["memory", "cartpole"],
+  "episodes": {"memory": 1200, "cartpole": 300},
+  "data_seed": 314159,
+  "seeds": [17, 29, 43],
+  "contexts": [1, 4, 12],
+  "precisions": ["fp32"],
+  "steps": {"memory": 900, "cartpole": 1200},
+  "batch_size": 32,
+  "width": 48,
+  "layers": 2,
+  "learning_rate": 0.0005,
+  "eval_episodes": {"memory": 200, "cartpole": 40},
+  "eval_seed": 100000,
+  "targets": {"memory": [0, 1], "cartpole": [100, 300, 500]},
+  "behavior_cloning": true
+}

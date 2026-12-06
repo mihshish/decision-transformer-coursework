@@ -1,0 +1,60 @@
+{
+  "completed": true,
+  "device": "cpu",
+  "precision_modes": [
+    "fp32",
+    "cpu_amp_fp16"
+  ],
+  "platform": "Windows-10-10.0.19044-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "python": "3.12.14",
+  "torch": "2.8.0+cpu",
+  "gymnasium": "1.2.2",
+  "numpy": "2.5.4",
+  "dataset_sha256": "48b38f3900a9ebc128e6f89999c14a9ba554d55183ed834411901ed5eecb98af",
+  "run_count": 56,
+  "regimes": [
+    [
+      "angle",
+      "dt",
+      1,
+      "fp32"
+    ],
+    [
+      "angle",
+      "dt",
+      4,
+      "fp32"
+    ],
+    [
+      "angle",
+      "dt",
+      12,
+      "fp32"
+    ],
+    [
+      "full",
+      "dt",
+      1,
+      "fp32"
+    ],
+    [
+      "full",
+      "dt",
+      4,
+      "fp32"
+    ],
+    [
+      "angle",
+      "bc",
+      1,
+      "fp32"
+    ],
+    [
+      "full",
+      "dt",
+      1,
+      "cpu_amp_fp16"
+    ]
+  ]
+}

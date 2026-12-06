@@ -1,0 +1,28 @@
+# Локальные окружения, кэш и настройки редакторов
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.ipynb_checkpoints/
+/.idea/
+/.vscode/
+Thumbs.db
+.DS_Store
+
+# Локальные настройки и ключи
+.env
+.env.*
+*.key
+*.pem
+
+# Новые запуски остаются локальными. В Git хранится опубликованная серия.
+/results/*
+!/results/pilot/
+!/results/analysis/
+!/results/audits/
+!/results/final/
+!/results/final_analysis/

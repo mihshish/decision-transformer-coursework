@@ -1,0 +1,19 @@
+{
+  "purpose": "Separation check only; do not include in final results",
+  "data_episodes": 240,
+  "data_seed": 202611181,
+  "split_seed": 202611182,
+  "seeds": [19],
+  "eval_episodes": 16,
+  "eval_seed": 700001,
+  "target_quantile": 0.75,
+  "steps": 500,
+  "validation_steps": [100, 250, 500],
+  "validation_windows": 192,
+  "batch_size": 24,
+  "width": 32,
+  "layers": 1,
+  "learning_rate": 0.0005,
+  "threads": 2,
+  "regimes": [["angle", "dt", 4, "fp32"], ["angle", "dt", 4, "cpu_amp_fp16"], ["angle", "dt", 1, "fp32"], ["angle", "dt", 12, "fp32"], ["full", "dt", 1, "fp32"]]
+}

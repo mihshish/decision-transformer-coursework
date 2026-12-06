@@ -1,0 +1,15 @@
+test_balanced_memory_evaluation_is_repeatable (test_core.StudyTests.test_balanced_memory_evaluation_is_repeatable) ... ok
+test_checkpoint_preserves_logits (test_core.StudyTests.test_checkpoint_preserves_logits) ... ok
+test_context_change_keeps_targets (test_core.StudyTests.test_context_change_keeps_targets) ... ok
+test_cpu_does_not_silently_replace_cuda_fp16 (test_core.StudyTests.test_cpu_does_not_silently_replace_cuda_fp16) ... ok
+test_current_and_future_actions_are_not_visible (test_core.StudyTests.test_current_and_future_actions_are_not_visible) ... ok
+test_datasets_roundtrip_without_pickle (test_core.StudyTests.test_datasets_roundtrip_without_pickle) ... ok
+test_episode_split_is_disjoint_and_repeatable (test_core.StudyTests.test_episode_split_is_disjoint_and_repeatable) ... ok
+test_left_padding_does_not_produce_nonfinite_gradients (test_core.StudyTests.test_left_padding_does_not_produce_nonfinite_gradients) ... ok
+test_memory_rules_and_terminal (test_core.StudyTests.test_memory_rules_and_terminal) ... ok
+test_rtg_includes_final_reward (test_core.StudyTests.test_rtg_includes_final_reward) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.339s
+
+OK

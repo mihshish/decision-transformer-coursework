@@ -1,0 +1,148 @@
+{
+  "title": "Алгоритм DT (Decision Transformer)",
+  "author": "Познянский Михаил Михайлович",
+  "group": "ИУ6-74Б",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "Colab_DT.ipynb",
+      "sha256": "feb578d2705dbb3e69d37371248ea1d922c326059274a5daec8d59bfc12f2c7b",
+      "bytes": 7150
+    },
+    {
+      "path": "configs/final_cpu.json",
+      "sha256": "501bfd383b81f4323c4098b062d1402ff5d71c9678c6b00052e18bcc18639a8f",
+      "bytes": 935
+    },
+    {
+      "path": "configs/final_cpu_dev.json",
+      "sha256": "f8392b67e2a0bb535fb77988519b36c31cbf6e0b217756d7c3cbc2d11a596f4b",
+      "bytes": 576
+    },
+    {
+      "path": "configs/final_cpu_smoke.json",
+      "sha256": "67f657398cc19103b07045b4bf252f7b0d1333cdf235a31c5445dac8a36a541a",
+      "bytes": 581
+    },
+    {
+      "path": "configs/gpu.json",
+      "sha256": "71d02bdca611ddd420bbfd9bcc87e085cd2363235e25e1adfa09dddb65a79f7c",
+      "bytes": 494
+    },
+    {
+      "path": "configs/pilot.json",
+      "sha256": "d711c8dd4e1f937af76112eadbcad45abcd2a59aea784fc887bcc72501be65ff",
+      "bytes": 482
+    },
+    {
+      "path": "configs/smoke.json",
+      "sha256": "c6d2155baff5a549804c2dd857a0df7daac0908307d9c9706ab57f3d1ffa7675",
+      "bytes": 464
+    },
+    {
+      "path": "dt_course/__init__.py",
+      "sha256": "fa5c9a587747c1ae977267f7d292720d4b8e5aa94996fba9a42c9263b8ff2798",
+      "bytes": 141
+    },
+    {
+      "path": "dt_course/analysis.py",
+      "sha256": "2467bb85a5c6f12c579c585ad8ab89284c6dee13f34a880edc84655ad686e7f2",
+      "bytes": 14996
+    },
+    {
+      "path": "dt_course/audit.py",
+      "sha256": "ba3a9eb72b56549d2b1796fa2a47dc590937bb369d1c44450347fdf67eba9584",
+      "bytes": 3572
+    },
+    {
+      "path": "dt_course/cli.py",
+      "sha256": "9664536737e219e98ac03384ecf7d35602cb16ad28d793b92650d00febe49435",
+      "bytes": 7959
+    },
+    {
+      "path": "dt_course/cpu_memory.py",
+      "sha256": "71a6ef4c46d08cc0975c34459dd90f7abd2f0ff90a7677c2eb2e65de7f3484ae",
+      "bytes": 9243
+    },
+    {
+      "path": "dt_course/data.py",
+      "sha256": "d120742847224c493b43137935e9ff2d2e5c7881935b08562355c76e339d2881",
+      "bytes": 7274
+    },
+    {
+      "path": "dt_course/envs.py",
+      "sha256": "246506ae543ea5d3b59c86a1aace21a9a9025d05653831b68a0eb9719386ed7a",
+      "bytes": 3174
+    },
+    {
+      "path": "dt_course/evaluate.py",
+      "sha256": "e7198484a6366ea97f2e9749b7ff14da384cc6e34b05d084e4d544195d3d167f",
+      "bytes": 5858
+    },
+    {
+      "path": "dt_course/final_analysis.py",
+      "sha256": "5cd38fc5eb8f60ddb96ac1cc4d8037dbce8fa9f03ce3943ae0c6b3baf01f5fcf",
+      "bytes": 19184
+    },
+    {
+      "path": "dt_course/final_study.py",
+      "sha256": "8099c6def557fc15efd8e4751346593e7773b4c1e9cff3deef27d64bda605ff3",
+      "bytes": 9476
+    },
+    {
+      "path": "dt_course/model.py",
+      "sha256": "f9ba1e3f52f4d9ed47285cdd740e017a03f9d57600b50d5d620a6ccd764a5791",
+      "bytes": 4671
+    },
+    {
+      "path": "dt_course/numeric.py",
+      "sha256": "d36b167f731303408868086d293edc9e6ab999b112d929cdd1597433e08e0c8f",
+      "bytes": 1476
+    },
+    {
+      "path": "dt_course/pendulum.py",
+      "sha256": "4a9c913f58472ca71a092316025aab84beac440b2392b0a5537990675dc936b5",
+      "bytes": 3210
+    },
+    {
+      "path": "dt_course/precision.py",
+      "sha256": "970cc30e08c18709e2a8f1394f63bf2e58bb96b379fe141d122d303281895fde",
+      "bytes": 4306
+    },
+    {
+      "path": "dt_course/train.py",
+      "sha256": "a30513237de745a8b53b2107901f7ec3359ece1ee22541c4beb20404b1b4e19f",
+      "bytes": 4897
+    },
+    {
+      "path": "environment_cpu.txt",
+      "sha256": "7e38514d13096f91e3fc550e9d7e231765c69e429465f6ade2854486bd77305c",
+      "bytes": 443
+    },
+    {
+      "path": "README.md",
+      "sha256": "c4014148aec21d124b56513b734a21c08a9b1420ec3b33f215a058e22f5a6515",
+      "bytes": 10036
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "3735cee994bbad517b9cd0e75809248d7f2152dbd005d2c65fc5ba2c3f35ce53",
+      "bytes": 64
+    },
+    {
+      "path": "run_cpu.ps1",
+      "sha256": "3f920ce241fdb95e8a17bb4092845d7e3b809f96c02968f169d6335e91b3f06d",
+      "bytes": 855
+    },
+    {
+      "path": "tests/test_core.py",
+      "sha256": "4ca75ae6eda3b4de4c5b29a38e949eeac936eb60720d456f4796e1c2f2a315dc",
+      "bytes": 5110
+    },
+    {
+      "path": "tests/test_final_study.py",
+      "sha256": "0f39500bda33de3b3886c7373df72a9b3b22a65dfd6a54777c0a7a81781e0eb7",
+      "bytes": 4153
+    }
+  ]
+}

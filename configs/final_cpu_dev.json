@@ -1,0 +1,19 @@
+{
+  "purpose": "Development only; separate initial states and seed, excluded from report tables",
+  "data_episodes": 320,
+  "data_seed": 202611183,
+  "split_seed": 202611184,
+  "seeds": [31],
+  "eval_episodes": 24,
+  "eval_seed": 710001,
+  "target_quantile": 0.5,
+  "steps": 1800,
+  "validation_steps": [300, 600, 1200, 1800],
+  "validation_windows": 384,
+  "batch_size": 24,
+  "width": 32,
+  "layers": 1,
+  "learning_rate": 0.001,
+  "threads": 2,
+  "regimes": [["full", "dt", 1, "fp32"], ["angle", "dt", 1, "fp32"], ["angle", "dt", 4, "fp32"], ["angle", "dt", 12, "fp32"]]
+}

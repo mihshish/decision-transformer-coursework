@@ -1,0 +1,30 @@
+{
+  "purpose": "Final comparison on independent held-out trajectories and episodes",
+  "data_episodes": 480,
+  "data_seed": 202611185,
+  "split_seed": 202611186,
+  "seeds": [17, 29, 43, 59, 71, 83, 97, 113],
+  "eval_episodes": 64,
+  "eval_seed": 810001,
+  "target_quantile": 0.5,
+  "steps": 1800,
+  "validation_steps": [300, 600, 1200, 1800],
+  "validation_windows": 512,
+  "batch_size": 24,
+  "width": 32,
+  "layers": 1,
+  "learning_rate": 0.001,
+  "threads": 2,
+  "quality_margin": 0.05,
+  "memory_ratio_target": 1.8,
+  "confidence_level": 0.95,
+  "primary_context_comparison": ["angle", 12, 1],
+  "primary_precision_comparison": ["full", 1],
+  "memory_contexts": [1, 4, 12],
+  "memory_repeats": 3,
+  "regimes": [
+    ["angle", "dt", 1, "fp32"], ["angle", "dt", 4, "fp32"], ["angle", "dt", 12, "fp32"],
+    ["full", "dt", 1, "fp32"], ["full", "dt", 4, "fp32"],
+    ["angle", "bc", 1, "fp32"], ["full", "dt", 1, "cpu_amp_fp16"]
+  ]
+}
